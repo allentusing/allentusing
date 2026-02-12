@@ -29,7 +29,6 @@ Software developer with expertise in procurement systems and software management
 ### Connect
 
 - [GitHub](https://github.com/allentusing)
-- [LinkedIn](https://linkedin.com/in/allentusing)
 
 ---
 
